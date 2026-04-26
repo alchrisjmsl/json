@@ -1,0 +1,29 @@
+{
+  "department_name": "Information Technology",
+  "employees": [
+    {
+      "id": 104,
+      "first_name": "John Rey",
+      "last_name": "Racaza",
+      "hire_date": "2019-03-15",
+      "job_title": "Teacher",
+      "salary": 75000
+    },
+    {
+      "id": 105,
+      "first_name": "Spiderman",
+      "last_name": "Capuras",
+      "hire_date": "2020-07-01",
+      "job_title": "Teacher",
+      "salary": 68000
+    },
+    {
+      "id": 106,
+      "first_name": "Troy",
+      "last_name": "Bongabong",
+      "hire_date": "2021-01-10",
+      "job_title": "Driver",
+      "salary": 62000
+    }
+  ]
+}
